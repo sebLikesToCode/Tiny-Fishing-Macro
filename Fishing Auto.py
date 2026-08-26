@@ -87,7 +87,7 @@ with mss.MSS() as sct:
             # 0.0005 is essentially "as fast as possible"
             time.sleep(0.006)
 
-            if fishing_time > 2000:
+            if fishing_time > 2100:
                 check_chest()
                 break
 
@@ -98,7 +98,7 @@ with mss.MSS() as sct:
 
             # FAST SWEEP: Only move if fish_move has changed
             if fish_move != last_move:
-                pyautogui.moveTo(fish_move, 775, _pause=False)
+                pyautogui.moveTo(fish_move, 825, _pause=False)
                 last_move = fish_move
 
             # Increments/Toggles the sweep target
